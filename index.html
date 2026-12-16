@@ -1,0 +1,142 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#101010">
+  <title>Mzanzi Stream | Feel the Music</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="topbar">
+    <a href="#" class="logo">MZANZI<span>STREAM</span></a>
+    <button class="menu-btn" id="menuBtn">☰</button>
+    <nav id="navigation">
+      <a href="#home">Home</a>
+      <a href="#discover">Discover</a>
+      <a href="#artists">Artists</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <p class="eyebrow">YOUR MUSIC. YOUR CULTURE.</p>
+      <h1>Feel the <span>Mzansi</span> Sound.</h1>
+      <p class="hero-text">
+        Discover the music you love, from Amapiano to Hip-hop.
+      </p>
+
+      <form class="search-box" id="searchForm">
+        <input
+          type="search"
+          id="searchInput"
+          placeholder="Search songs, artists or music..."
+          aria-label="Search music"
+        >
+        <button type="submit">Search</button>
+      </form>
+
+      <p class="search-note">
+        Discover music from YouTube and independent artists.
+      </p>
+    </section>
+
+    <section class="section" id="discover">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">EXPLORE YOUR SOUND</p>
+          <h2>Music Categories</h2>
+        </div>
+      </div>
+
+      <div class="categories">
+        <button class="category amapiano" data-category="Amapiano">Amapiano</button>
+        <button class="category hiphop" data-category="Hip-hop">Hip-hop</button>
+        <button class="category gospel" data-category="Gospel">Gospel</button>
+        <button class="category house" data-category="House">House</button>
+        <button class="category afro" data-category="Afrobeats">Afrobeats</button>
+        <button class="category jazz" data-category="Jazz">Jazz</button>
+      </div>
+    </section>
+
+    
+<section class="section player-section" id="playerSection">
+  <div class="section-heading">
+    <div>
+      <p class="eyebrow">NOW PLAYING</p>
+      <h2 id="nowPlayingTitle">Choose Your Music</h2>
+    </div>
+  </div>
+
+  <!-- MUSIC PLAYER LOOK -->
+  <div class="music-player-box">
+    <img id="nowPlayingThumb" src="" alt="" style="width:100%; border-radius:12px; display:none;">
+    <p id="nowPlayingArtist" style="opacity:0.7;">Mzansi Stream</p>
+    <div style="display:flex; gap:10px; justify-content:center; margin-top:10px;">
+      <button id="playPauseBtn" style="padding:12px 24px; border-radius:50px; background:#FFD400; border:none; font-weight:bold;">▶ Play</button>
+    </div>
+    <p id="playerStatus" class="search-note">Select a song below to start listening.</p>
+  </div>
+
+  <!-- Real YouTube player - kept small, like music sites do -->
+  <div class="youtube-player" id="youtubePlayer" style="height:180px; margin-top:12px; border-radius:12px; overflow:hidden;"></div>
+</section>>
+
+
+    <section class="section" id="results">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">FIND YOUR NEXT FAVOURITE</p>
+          <h2 id="resultsTitle">Trending Music</h2>
+        </div>
+      </div>
+
+      <div class="music-grid" id="musicGrid">
+        <div class="music-card">
+          <div class="music-art art-one">♫</div>
+          <h3>Amapiano Vibes</h3>
+          <p>Mzansi Sounds</p>
+          <span class="source-label">Sample content</span>
+        </div>
+
+        <div class="music-card">
+          <div class="music-art art-two">♫</div>
+          <h3>Hip-hop Nation</h3>
+          <p>Mzansi Sounds</p>
+          <span class="source-label">Sample content</span>
+        </div>
+
+        <div class="music-card">
+          <div class="music-art art-three">♫</div>
+          <h3>Afro House Mix</h3>
+          <p>Mzansi Sounds</p>
+          <span class="source-label">Sample content</span>
+        </div>
+      </div>
+      <p class="empty-message" id="emptyMessage" hidden>
+        No matching music found. Try another search.
+      </p>
+    </section>
+
+    <section class="artist-section" id="artists">
+      <p class="eyebrow">LOCAL TALENT. GLOBAL SOUND.</p>
+      <h2>Independent Artists</h2>
+      <p>
+        A home for South African artists to share music they own
+        or have permission to distribute.
+      </p>
+      <button class="outline-btn" id="artistBtn">Coming Soon</button>
+    </section>
+  </main>
+
+  <footer>
+    <a href="#home" class="logo">MZANZI<span>STREAM</span></a>
+    <p>Made for the love of South African music.</p>
+    <p class="copyright">© 2026 Mzanzi Stream. All rights reserved.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
